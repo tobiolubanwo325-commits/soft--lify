@@ -1,0 +1,21 @@
+{
+  "name": "SOFT LIFY",
+  "short_name": "SOFT LIFY",
+  "description": "SOFT LIFY Live Streaming, Audio & Social Community App",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FF8A00",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=192",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=512",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

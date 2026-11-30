@@ -1,0 +1,6 @@
+{
+  "name": "SOFT LIFY",
+  "description": "SOFT LIFY live streaming, audio rooms, coin trading, and social community app in live mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
